@@ -1,9 +1,12 @@
-const CACHE = 'sabq-sahel-v2';
+const CACHE = 'sabq-sahel-v3';
 const ASSETS = [
   './',
   './index.html',
   './style.css',
   './game.js',
+  './manifest.json',
+  './icon-192.png',
+  './icon-512.png',
   'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js'
 ];
 
