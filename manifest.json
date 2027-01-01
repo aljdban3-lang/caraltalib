@@ -1,0 +1,17 @@
+{
+  "name": "سباق الساحل",
+  "short_name": "سباق الساحل",
+  "description": "لعبة سباق ثلاثية الأبعاد تعمل في متصفح الجوال",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "https://aljdban3-lang.github.io/caraltalib/",
+  "scope": "https://aljdban3-lang.github.io/caraltalib/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d1b2a",
+  "theme_color": "#123a5e",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
